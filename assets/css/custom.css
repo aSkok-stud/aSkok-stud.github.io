@@ -53,6 +53,10 @@ section {
     border-radius: 10px;
 }
 
+.kanban-progress {
+    height: 20px;
+}
+
 button[type=submit] {
     background-color: #071199;
     color: #ffffff;
@@ -99,6 +103,10 @@ button[type=submit] {
 
 /* LD10 */
 
+#skill-kanban {
+    padding: 50px 10px;
+}
+
 .kanban-top {
     background-color: #ffffff;
     border: 2px solid #585858;
@@ -107,19 +115,121 @@ button[type=submit] {
     padding: 10px;
 }
 
+.kanban-top p {
+    font-style: normal;
+    font-size: 12px;
+    color: #585858;
+}
+
 .kanban-top-info {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+
+.kanban-bottom-info {
     display: flex;
     justify-content: space-between;
 }
 
-.kanban-top-info p {
-    font-style: normal;
-    font-size: 12px;
-    color: #585858;
+.kanban-bottom-info span {
+    font-style: bold;
+    font-size: 14px;
+    font-weight: 800;
+    color: #000000;
 }
 
 .kanban-block {
     border-radius: 10px;
     padding: 10px;
     /* color: #0099ffbd; */
+    flex: 1 1 0;
+    min-width: 0;
+}
+
+
+.kanban-table {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 10px 0;
+}
+
+.kanban-table p, .kanban-table span {
+    font-style: normal;
+    font-size: 11px;
+    color: #585858;
+}
+
+.kanban-table h5, .kanban-table h6 {
+    /* color: #000000; */
+}
+
+.kanban-table-column {
+    border: 2px solid #585858;
+    box-shadow: 0px 0px 5px #a7a2a2;
+    border-radius: 10px;
+    flex: 1 1 0;
+    min-width: 0;
+}
+
+.kanban-table-header {
+    padding: 10px;
+    border-radius: 10px 10px 0 0;
+    border: 2px solid;
+}
+
+.kanban-table-field {
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.kanban-table-element {
+    padding: 10px;
+    border: 2px solid #585858;
+    box-shadow: 0px 0px 5px #a7a2a2;
+    border-radius: 10px;
+    flex: 1 1 0;
+    min-width: 0;
+}
+
+.element-xp {
+    background-color: #eeeeee;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+#kanban-planned .kanban-table-header {
+    background-color: #fff3dd; 
+    border-color: #ffa600;
+}
+
+#kanban-planned .element-status {
+    background-color: #fff3dd;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+#kanban-active .kanban-table-header {
+    background-color: #ddeeff; 
+    border-color: #0080ff;
+}
+
+#kanban-active .element-status {
+    background-color: #ddeeff;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+#kanban-completed .kanban-table-header {
+    background-color: #ddffe8;
+    border-color: #00b439;
+}
+
+#kanban-completed .element-status {
+    background-color: #ddffe8;
+    padding: 5px;
+    border-radius: 5px;
 }
