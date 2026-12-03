@@ -237,3 +237,47 @@ button[type=submit] {
     padding: 5px;
     border-radius: 5px;
 }
+
+@keyframes progressSectionBackground {
+    from { background-position: 0 0; }
+    to { background-position: 0 100%; }
+}
+
+#services {
+    background: linear-gradient(to bottom, #ffffff, #74b0ff, #ffffff);
+    background-size: 100% 200%;
+    animation: progressSectionBackground 6s ease-in-out infinite alternate;
+}
+
+.shapes {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px auto;
+}
+
+.triangle {
+  width: 0;
+  height: 0;
+  border-left: 80px solid transparent;
+  border-right: 80px solid transparent;
+  border-bottom: 140px solid #071199;
+  animation: scaling 2s ease-in-out infinite alternate;
+}
+
+.rectangle {
+  width: 140px;
+  height: 140px;
+  background: #071199;
+  animation: rotation 4s linear infinite;
+}
+
+@keyframes rotation {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+@keyframes scaling {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+}
