@@ -281,3 +281,15 @@ button[type=submit] {
     0%, 100% { transform: scale(1); }
     50% { transform: scale(1.2); }
 }
+
+/* LD11 */
+
+.php-email-form {
+    font-size: 14px;
+    padding: 10px 15px;
+    box-shadow: none;
+    border-radius: 0;
+    color: var(--default-color);
+    background-color: color-mix(in srgb, var(--background-color), transparent 50%);
+    border-color: color-mix(in srgb, var(--default-color), transparent 80%);
+}
